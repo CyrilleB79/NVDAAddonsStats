@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T21:43:28.346892Z",
-    "generation_duration_seconds": 291.23,
-    "total_addons": 846,
-    "github_api_requests": 832
+    "generated_at": "2026-12-19T04:31:54.202835Z",
+    "generation_duration_seconds": 274.87,
+    "total_addons": 845,
+    "github_api_requests": 831
   },
   "items": [
     {
@@ -63,7 +63,7 @@
       "publisher": "Halimon Alexandr",
       "submission_time": 1795202574000,
       "on_github": true,
-      "download_count": 688,
+      "download_count": 689,
       "asset_missing": false
     },
     {
@@ -159,7 +159,7 @@
       "publisher": "NVDA_TH",
       "submission_time": 1794821803000,
       "on_github": true,
-      "download_count": 157,
+      "download_count": 158,
       "asset_missing": false
     },
     {
@@ -171,7 +171,7 @@
       "publisher": "Hrvoje Katic <hrvojekatic@gmail.com>, Abdel <abdelkrim.bensaid@gmail.com>",
       "submission_time": 1788716462000,
       "on_github": true,
-      "download_count": 12170,
+      "download_count": 12175,
       "asset_missing": false
     },
     {
@@ -219,7 +219,7 @@
       "publisher": "Darko Milošević",
       "submission_time": 1750447632000,
       "on_github": true,
-      "download_count": 5285,
+      "download_count": 5286,
       "asset_missing": false
     },
     {
@@ -231,7 +231,7 @@
       "publisher": "Angel Alcántar",
       "submission_time": 1779118236000,
       "on_github": true,
-      "download_count": 2981,
+      "download_count": 2982,
       "asset_missing": false
     },
     {
@@ -255,7 +255,7 @@
       "publisher": "Javi Dominguez",
       "submission_time": 1789424549000,
       "on_github": true,
-      "download_count": 4460,
+      "download_count": 4464,
       "asset_missing": false
     },
     {
@@ -267,7 +267,7 @@
       "publisher": "Mohammadhosein Ghezelsofla",
       "submission_time": 1796763371000,
       "on_github": true,
-      "download_count": 96,
+      "download_count": 98,
       "asset_missing": false
     },
     {
@@ -291,7 +291,7 @@
       "publisher": "tedgalanos",
       "submission_time": 1795443401000,
       "on_github": true,
-      "download_count": 110,
+      "download_count": 111,
       "asset_missing": false
     },
     {
@@ -315,7 +315,7 @@
       "publisher": "abdel792",
       "submission_time": 1797032125000,
       "on_github": true,
-      "download_count": 998,
+      "download_count": 1006,
       "asset_missing": false
     },
     {
@@ -339,7 +339,7 @@
       "publisher": "albzan",
       "submission_time": null,
       "on_github": true,
-      "download_count": 3073,
+      "download_count": 3074,
       "asset_missing": false
     },
     {
@@ -363,7 +363,7 @@
       "publisher": "Norlay",
       "submission_time": 1793777270000,
       "on_github": true,
-      "download_count": 205,
+      "download_count": 206,
       "asset_missing": false
     },
     {
@@ -399,7 +399,7 @@
       "publisher": "Accessible tech labs India",
       "submission_time": 1791853206000,
       "on_github": true,
-      "download_count": 286,
+      "download_count": 287,
       "asset_missing": false
     },
     {
@@ -411,7 +411,7 @@
       "publisher": "Mister Anas",
       "submission_time": 1795113076000,
       "on_github": true,
-      "download_count": 273,
+      "download_count": 274,
       "asset_missing": false
     },
     {
@@ -471,7 +471,7 @@
       "publisher": "Oleksandr Gryshchenko",
       "submission_time": 1792799818000,
       "on_github": true,
-      "download_count": 1794,
+      "download_count": 1796,
       "asset_missing": false
     },
     {
@@ -483,7 +483,7 @@
       "publisher": "Võ Duy Khánh",
       "submission_time": 1797321523000,
       "on_github": true,
-      "download_count": 77,
+      "download_count": 78,
       "asset_missing": false
     },
     {
@@ -495,7 +495,7 @@
       "publisher": "Leonard de Ruijter",
       "submission_time": 1797257597000,
       "on_github": true,
-      "download_count": 312,
+      "download_count": 316,
       "asset_missing": false
     },
     {
@@ -555,7 +555,7 @@
       "publisher": "Stephen Clower",
       "submission_time": 1786393169000,
       "on_github": true,
-      "download_count": 405,
+      "download_count": 406,
       "asset_missing": false
     },
     {
@@ -567,7 +567,7 @@
       "publisher": "Rui Fontes",
       "submission_time": 1777683017000,
       "on_github": true,
-      "download_count": 4417,
+      "download_count": 4421,
       "asset_missing": false
     },
     {
@@ -591,7 +591,7 @@
       "publisher": "Alberto Buffolino",
       "submission_time": null,
       "on_github": true,
-      "download_count": 10106,
+      "download_count": 10109,
       "asset_missing": false
     },
     {
@@ -675,7 +675,7 @@
       "publisher": "Oleksandr Gryshchenko",
       "submission_time": 1792591880000,
       "on_github": true,
-      "download_count": 1876,
+      "download_count": 1878,
       "asset_missing": false
     },
     {
@@ -699,7 +699,7 @@
       "publisher": "Andre Louis",
       "submission_time": 1797444780000,
       "on_github": true,
-      "download_count": 257,
+      "download_count": 267,
       "asset_missing": false
     },
     {
@@ -711,7 +711,7 @@
       "publisher": "Edilberto Fonseca",
       "submission_time": 1793983171000,
       "on_github": true,
-      "download_count": 991,
+      "download_count": 992,
       "asset_missing": false
     },
     {
@@ -771,7 +771,7 @@
       "publisher": "Javi Dominguez",
       "submission_time": 1787856558000,
       "on_github": true,
-      "download_count": 12459,
+      "download_count": 12463,
       "asset_missing": false
     },
     {
@@ -841,7 +841,7 @@
       "publisher": "Pratik Patel",
       "submission_time": 1784532407000,
       "on_github": true,
-      "download_count": 2296,
+      "download_count": 2297,
       "asset_missing": false
     },
     {
@@ -853,7 +853,7 @@
       "publisher": "Nandan Kumar Singh",
       "submission_time": 1791330018000,
       "on_github": true,
-      "download_count": 316,
+      "download_count": 317,
       "asset_missing": false
     },
     {
@@ -889,7 +889,7 @@
       "publisher": "Nuno Costa",
       "submission_time": 1794406435000,
       "on_github": true,
-      "download_count": 4471,
+      "download_count": 4477,
       "asset_missing": false
     },
     {
@@ -901,7 +901,7 @@
       "publisher": "addonFactory",
       "submission_time": 1788154210000,
       "on_github": true,
-      "download_count": 16646,
+      "download_count": 16654,
       "asset_missing": false
     },
     {
@@ -913,7 +913,7 @@
       "publisher": "Rui Batista",
       "submission_time": 1787579742000,
       "on_github": true,
-      "download_count": 7915,
+      "download_count": 7919,
       "asset_missing": false
     },
     {
@@ -961,7 +961,7 @@
       "publisher": "francisco figueiredo e nuno costa",
       "submission_time": 1797428100000,
       "on_github": true,
-      "download_count": 132,
+      "download_count": 135,
       "asset_missing": false
     },
     {
@@ -1021,7 +1021,7 @@
       "publisher": "huaiyinfeilong <huaiyinfeilong@163.com>",
       "submission_time": 1778229372000,
       "on_github": true,
-      "download_count": 5212,
+      "download_count": 5215,
       "asset_missing": false
     },
     {
@@ -1057,7 +1057,7 @@
       "publisher": "josephsl",
       "submission_time": 1797335763000,
       "on_github": true,
-      "download_count": 1514,
+      "download_count": 1532,
       "asset_missing": false
     },
     {
@@ -1069,7 +1069,7 @@
       "publisher": "Alberto Buffolino",
       "submission_time": 1781527938000,
       "on_github": true,
-      "download_count": 2745,
+      "download_count": 2747,
       "asset_missing": false
     },
     {
@@ -1081,7 +1081,7 @@
       "publisher": "Cyrille Bougot",
       "submission_time": 1787563403000,
       "on_github": true,
-      "download_count": 6077,
+      "download_count": 6081,
       "asset_missing": false
     },
     {
@@ -1117,7 +1117,7 @@
       "publisher": "Marlon Sousa, Thiago Seus",
       "submission_time": 1784027430000,
       "on_github": true,
-      "download_count": 1904,
+      "download_count": 1905,
       "asset_missing": false
     },
     {
@@ -1177,7 +1177,7 @@
       "publisher": "Sontech - Eyal Sonsino",
       "submission_time": 1795607135000,
       "on_github": true,
-      "download_count": 524,
+      "download_count": 526,
       "asset_missing": false
     },
     {
@@ -1213,7 +1213,7 @@
       "publisher": "Philipp Hasel",
       "submission_time": 1796401651000,
       "on_github": true,
-      "download_count": 94,
+      "download_count": 95,
       "asset_missing": false
     },
     {
@@ -1225,7 +1225,7 @@
       "publisher": "Ibrahim Badawy",
       "submission_time": 1796370172000,
       "on_github": true,
-      "download_count": 93,
+      "download_count": 95,
       "asset_missing": false
     },
     {
@@ -1237,7 +1237,7 @@
       "publisher": "huaiyinfeilong",
       "submission_time": 1778149925000,
       "on_github": true,
-      "download_count": 6627,
+      "download_count": 6629,
       "asset_missing": false
     },
     {
@@ -1249,7 +1249,7 @@
       "publisher": "Andhi Mardianto",
       "submission_time": 1777906857000,
       "on_github": true,
-      "download_count": 1785,
+      "download_count": 1786,
       "asset_missing": false
     },
     {
@@ -1333,7 +1333,7 @@
       "publisher": "Alberto Buffolino",
       "submission_time": 1783355123000,
       "on_github": true,
-      "download_count": 2458,
+      "download_count": 2460,
       "asset_missing": false
     },
     {
@@ -1367,7 +1367,7 @@
       "publisher": "NVDA Contributors",
       "submission_time": 1778234242000,
       "on_github": true,
-      "download_count": 3169,
+      "download_count": 3171,
       "asset_missing": false
     },
     {
@@ -1415,7 +1415,7 @@
       "publisher": "Leonard de Ruijter",
       "submission_time": 1797248540000,
       "on_github": true,
-      "download_count": 920,
+      "download_count": 940,
       "asset_missing": false
     },
     {
@@ -1463,7 +1463,7 @@
       "publisher": "nvdaes",
       "submission_time": 1792878463000,
       "on_github": true,
-      "download_count": 764,
+      "download_count": 765,
       "asset_missing": false
     },
     {
@@ -1475,7 +1475,7 @@
       "publisher": "Maurizio Barra",
       "submission_time": 1797615832000,
       "on_github": true,
-      "download_count": 8,
+      "download_count": 15,
       "asset_missing": false
     },
     {
@@ -1533,7 +1533,7 @@
       "publisher": "Mohammed Alfehaida",
       "submission_time": 1796067288000,
       "on_github": true,
-      "download_count": 90,
+      "download_count": 91,
       "asset_missing": false
     },
     {
@@ -1545,7 +1545,7 @@
       "publisher": "Mohammadhosein Ghezelsofla",
       "submission_time": 1796680036000,
       "on_github": true,
-      "download_count": 73,
+      "download_count": 74,
       "asset_missing": false
     },
     {
@@ -1581,7 +1581,7 @@
       "publisher": "Chai Chaimee and Peera Pilarit",
       "submission_time": 1793012096000,
       "on_github": true,
-      "download_count": 1012,
+      "download_count": 1013,
       "asset_missing": false
     },
     {
@@ -1629,7 +1629,7 @@
       "publisher": "Mehran Latifi",
       "submission_time": 1779997717000,
       "on_github": true,
-      "download_count": 1666,
+      "download_count": 1669,
       "asset_missing": false
     },
     {
@@ -1641,7 +1641,7 @@
       "publisher": "abdel792",
       "submission_time": 1797032000000,
       "on_github": true,
-      "download_count": 974,
+      "download_count": 985,
       "asset_missing": false
     },
     {
@@ -1653,7 +1653,7 @@
       "publisher": "Marco Leija <marcoleija@marco-ml.com>",
       "submission_time": 1759215379000,
       "on_github": true,
-      "download_count": 952,
+      "download_count": 953,
       "asset_missing": false
     },
     {
@@ -1677,7 +1677,7 @@
       "publisher": "Shaima Almarzooqi",
       "submission_time": 1786527114000,
       "on_github": true,
-      "download_count": 1213,
+      "download_count": 1214,
       "asset_missing": false
     },
     {
@@ -1735,7 +1735,7 @@
       "publisher": "Javi Dominguez",
       "submission_time": 1789420686000,
       "on_github": true,
-      "download_count": 1327,
+      "download_count": 1328,
       "asset_missing": false
     },
     {
@@ -1747,7 +1747,7 @@
       "publisher": "Chai Chaimee",
       "submission_time": 1795916792000,
       "on_github": true,
-      "download_count": 1064,
+      "download_count": 1066,
       "asset_missing": false
     },
     {
@@ -1771,7 +1771,7 @@
       "publisher": "Cary-rowen <cary-rowen@outlook.com>",
       "submission_time": 1794932429000,
       "on_github": true,
-      "download_count": 633,
+      "download_count": 634,
       "asset_missing": false
     },
     {
@@ -1783,7 +1783,7 @@
       "publisher": "Muhammad",
       "submission_time": 1794035654000,
       "on_github": true,
-      "download_count": 2077,
+      "download_count": 2078,
       "asset_missing": false
     },
     {
@@ -1891,7 +1891,7 @@
       "publisher": "Ruslan Dolovaniuk",
       "submission_time": 1797530368000,
       "on_github": true,
-      "download_count": 405,
+      "download_count": 434,
       "asset_missing": false
     },
     {
@@ -1913,7 +1913,7 @@
       "publisher": "josephsl",
       "submission_time": 1797337256000,
       "on_github": true,
-      "download_count": 277,
+      "download_count": 283,
       "asset_missing": false
     },
     {
@@ -1985,7 +1985,7 @@
       "publisher": "Çağrı Doğan <cagrid@hotmail.com>",
       "submission_time": 1796741584000,
       "on_github": true,
-      "download_count": 1643,
+      "download_count": 1653,
       "asset_missing": false
     },
     {
@@ -2009,7 +2009,7 @@
       "publisher": "Julian Dreykorn",
       "submission_time": 1796681125000,
       "on_github": true,
-      "download_count": 46,
+      "download_count": 50,
       "asset_missing": false
     },
     {
@@ -2057,7 +2057,7 @@
       "publisher": "Edilberto Fonseca",
       "submission_time": 1794328117000,
       "on_github": true,
-      "download_count": 530,
+      "download_count": 533,
       "asset_missing": false
     },
     {
@@ -2081,7 +2081,7 @@
       "publisher": "Athiban Vijay",
       "submission_time": 1795585671000,
       "on_github": true,
-      "download_count": 478,
+      "download_count": 480,
       "asset_missing": false
     },
     {
@@ -2093,7 +2093,7 @@
       "publisher": "cary-rowen <manchen_0528@outlook.com>",
       "submission_time": 1795776229000,
       "on_github": true,
-      "download_count": 527,
+      "download_count": 528,
       "asset_missing": false
     },
     {
@@ -2117,7 +2117,7 @@
       "publisher": "ashleygrobler04",
       "submission_time": null,
       "on_github": true,
-      "download_count": 2012,
+      "download_count": 2014,
       "asset_missing": false
     },
     {
@@ -2153,7 +2153,7 @@
       "publisher": "Rui Fontes",
       "submission_time": 1778090799000,
       "on_github": true,
-      "download_count": 4549,
+      "download_count": 4550,
       "asset_missing": false
     },
     {
@@ -2165,7 +2165,7 @@
       "publisher": "josephsl",
       "submission_time": 1789934923000,
       "on_github": true,
-      "download_count": 718,
+      "download_count": 719,
       "asset_missing": false
     },
     {
@@ -2177,7 +2177,7 @@
       "publisher": "mister anas",
       "submission_time": 1747820056000,
       "on_github": true,
-      "download_count": 3590,
+      "download_count": 3591,
       "asset_missing": false
     },
     {
@@ -2211,7 +2211,7 @@
       "publisher": "nvdaes",
       "submission_time": 1792878626000,
       "on_github": true,
-      "download_count": 5030,
+      "download_count": 5033,
       "asset_missing": false
     },
     {
@@ -2259,7 +2259,7 @@
       "publisher": "Muhammad Furqan",
       "submission_time": 1796392829000,
       "on_github": true,
-      "download_count": 63,
+      "download_count": 64,
       "asset_missing": false
     },
     {
@@ -2271,7 +2271,7 @@
       "publisher": "Accessible tech labs India",
       "submission_time": 1789580889000,
       "on_github": true,
-      "download_count": 519,
+      "download_count": 520,
       "asset_missing": false
     },
     {
@@ -2283,7 +2283,7 @@
       "publisher": "LUCA",
       "submission_time": 1788674627000,
       "on_github": true,
-      "download_count": 399,
+      "download_count": 400,
       "asset_missing": false
     },
     {
@@ -2295,7 +2295,7 @@
       "publisher": "addonFactory",
       "submission_time": 1789518100000,
       "on_github": true,
-      "download_count": 249,
+      "download_count": 251,
       "asset_missing": false
     },
     {
@@ -2319,7 +2319,7 @@
       "publisher": "Emil-18",
       "submission_time": 1779689322000,
       "on_github": true,
-      "download_count": 1604,
+      "download_count": 1606,
       "asset_missing": false
     },
     {
@@ -2331,7 +2331,7 @@
       "publisher": "Carter Temm <carter@ctemm.me> and other contributors",
       "submission_time": 1796460048000,
       "on_github": true,
-      "download_count": 1964,
+      "download_count": 1970,
       "asset_missing": false
     },
     {
@@ -2343,7 +2343,7 @@
       "publisher": "Mohammed Al-Fehaida",
       "submission_time": 1794962411000,
       "on_github": true,
-      "download_count": 155,
+      "download_count": 156,
       "asset_missing": false
     },
     {
@@ -2355,7 +2355,7 @@
       "publisher": "Mister Anas",
       "submission_time": 1780502735000,
       "on_github": true,
-      "download_count": 1687,
+      "download_count": 1688,
       "asset_missing": false
     },
     {
@@ -2379,7 +2379,7 @@
       "publisher": "josephsl",
       "submission_time": 1797335638000,
       "on_github": true,
-      "download_count": 219,
+      "download_count": 220,
       "asset_missing": false
     },
     {
@@ -2451,7 +2451,7 @@
       "publisher": "Leo",
       "submission_time": 1794442385000,
       "on_github": true,
-      "download_count": 537,
+      "download_count": 538,
       "asset_missing": false
     },
     {
@@ -2463,7 +2463,7 @@
       "publisher": "Lukáš Hosnedl",
       "submission_time": 1788649532000,
       "on_github": true,
-      "download_count": 262,
+      "download_count": 263,
       "asset_missing": false
     },
     {
@@ -2511,7 +2511,7 @@
       "publisher": "Naday",
       "submission_time": 1797121013000,
       "on_github": true,
-      "download_count": 115,
+      "download_count": 116,
       "asset_missing": false
     },
     {
@@ -2523,7 +2523,7 @@
       "publisher": "alekssamos",
       "submission_time": 1778238004000,
       "on_github": true,
-      "download_count": 7077,
+      "download_count": 7079,
       "asset_missing": false
     },
     {
@@ -2571,7 +2571,7 @@
       "publisher": "hamidrehzaey",
       "submission_time": 1795666345000,
       "on_github": true,
-      "download_count": 976,
+      "download_count": 979,
       "asset_missing": false
     },
     {
@@ -2643,7 +2643,7 @@
       "publisher": "Yannick Plassiard, salmanf16",
       "submission_time": 1787523180000,
       "on_github": true,
-      "download_count": 6674,
+      "download_count": 6678,
       "asset_missing": false
     },
     {
@@ -2667,7 +2667,7 @@
       "publisher": "Accessible Tantra",
       "submission_time": 1796147296000,
       "on_github": true,
-      "download_count": 243,
+      "download_count": 244,
       "asset_missing": false
     },
     {
@@ -2679,7 +2679,7 @@
       "publisher": "josephsl",
       "submission_time": 1797336182000,
       "on_github": true,
-      "download_count": 262,
+      "download_count": 272,
       "asset_missing": false
     },
     {
@@ -2703,7 +2703,7 @@
       "publisher": "Tony Malykh <anton.malykh@gmail.com>",
       "submission_time": 1792453704000,
       "on_github": true,
-      "download_count": 975,
+      "download_count": 977,
       "asset_missing": false
     },
     {
@@ -2727,7 +2727,7 @@
       "publisher": "Chai Chaimee",
       "submission_time": 1795661291000,
       "on_github": true,
-      "download_count": 143,
+      "download_count": 144,
       "asset_missing": false
     },
     {
@@ -2775,7 +2775,7 @@
       "publisher": "Cyrille Bougot",
       "submission_time": 1777458405000,
       "on_github": true,
-      "download_count": 2492,
+      "download_count": 2493,
       "asset_missing": false
     },
     {
@@ -2835,7 +2835,7 @@
       "publisher": "Felipe Garcia",
       "submission_time": 1797348850000,
       "on_github": true,
-      "download_count": 114,
+      "download_count": 115,
       "asset_missing": false
     },
     {
@@ -2871,7 +2871,7 @@
       "publisher": "Fahri Bağcı",
       "submission_time": 1791981407000,
       "on_github": true,
-      "download_count": 240,
+      "download_count": 241,
       "asset_missing": false
     },
     {
@@ -2907,7 +2907,7 @@
       "publisher": "Leandro Souza",
       "submission_time": 1795542021000,
       "on_github": true,
-      "download_count": 156,
+      "download_count": 157,
       "asset_missing": false
     },
     {
@@ -2931,7 +2931,7 @@
       "publisher": "AAClause",
       "submission_time": 1781644754000,
       "on_github": true,
-      "download_count": 2697,
+      "download_count": 2699,
       "asset_missing": false
     },
     {
@@ -2991,7 +2991,7 @@
       "publisher": "Jiri Holzinger",
       "submission_time": 1796068530000,
       "on_github": true,
-      "download_count": 214,
+      "download_count": 215,
       "asset_missing": false
     },
     {
@@ -3003,7 +3003,7 @@
       "publisher": "Andhi Mardianto",
       "submission_time": 1777907916000,
       "on_github": true,
-      "download_count": 1394,
+      "download_count": 1397,
       "asset_missing": false
     },
     {
@@ -3015,7 +3015,7 @@
       "publisher": "nvdaes",
       "submission_time": 1795931744000,
       "on_github": true,
-      "download_count": 1224,
+      "download_count": 1227,
       "asset_missing": false
     },
     {
@@ -3111,7 +3111,7 @@
       "publisher": "Ahmed Samy",
       "submission_time": 1793082042000,
       "on_github": true,
-      "download_count": 6540,
+      "download_count": 6555,
       "asset_missing": false
     },
     {
@@ -3135,7 +3135,7 @@
       "publisher": "Nguyễn Văn Khang",
       "submission_time": 1796609572000,
       "on_github": true,
-      "download_count": 42,
+      "download_count": 44,
       "asset_missing": false
     },
     {
@@ -3159,7 +3159,7 @@
       "publisher": "Cary-rowen <manchen_0528@outlook.com>, hwf1324 <1398969445@qq.com>",
       "submission_time": 1777566680000,
       "on_github": true,
-      "download_count": 3813,
+      "download_count": 3814,
       "asset_missing": false
     },
     {
@@ -3195,7 +3195,7 @@
       "publisher": "Bibek Sharma Dhakal",
       "submission_time": 1792979151000,
       "on_github": true,
-      "download_count": 335,
+      "download_count": 336,
       "asset_missing": false
     },
     {
@@ -3313,7 +3313,7 @@
       "publisher": "jmdaweb",
       "submission_time": 1777634028000,
       "on_github": true,
-      "download_count": 4082,
+      "download_count": 4083,
       "asset_missing": false
     },
     {
@@ -3361,7 +3361,7 @@
       "publisher": "Cyrille Bougot",
       "submission_time": 1777563082000,
       "on_github": true,
-      "download_count": 2995,
+      "download_count": 2996,
       "asset_missing": false
     },
     {
@@ -3373,7 +3373,7 @@
       "publisher": "ChenZ2000",
       "submission_time": 1790860435000,
       "on_github": true,
-      "download_count": 208,
+      "download_count": 210,
       "asset_missing": false
     },
     {
@@ -3385,7 +3385,7 @@
       "publisher": "Luke Davis, josephsl",
       "submission_time": 1777627591000,
       "on_github": true,
-      "download_count": 2563,
+      "download_count": 2565,
       "asset_missing": false
     },
     {
@@ -3457,7 +3457,7 @@
       "publisher": "Dalen",
       "submission_time": 1791615850000,
       "on_github": true,
-      "download_count": 701,
+      "download_count": 702,
       "asset_missing": false
     },
     {
@@ -3517,7 +3517,7 @@
       "publisher": "José Pérez",
       "submission_time": 1791208472000,
       "on_github": true,
-      "download_count": 531,
+      "download_count": 533,
       "asset_missing": false
     },
     {
@@ -3529,7 +3529,7 @@
       "publisher": "Derek Riemer <driemer.riemer@gmail.com>",
       "submission_time": 1754963402000,
       "on_github": true,
-      "download_count": 1531,
+      "download_count": 1532,
       "asset_missing": false
     },
     {
@@ -3541,7 +3541,7 @@
       "publisher": "Fauzan January",
       "submission_time": 1779676688000,
       "on_github": true,
-      "download_count": 1295,
+      "download_count": 1296,
       "asset_missing": false
     },
     {
@@ -3553,7 +3553,7 @@
       "publisher": "kai-k@foxmail.com",
       "submission_time": 1796654109000,
       "on_github": true,
-      "download_count": 41,
+      "download_count": 44,
       "asset_missing": false
     },
     {
@@ -3577,7 +3577,7 @@
       "publisher": "abdel792",
       "submission_time": 1797032281000,
       "on_github": true,
-      "download_count": 126,
+      "download_count": 127,
       "asset_missing": false
     },
     {
@@ -3635,7 +3635,7 @@
       "publisher": "jmdaweb",
       "submission_time": 1777462058000,
       "on_github": true,
-      "download_count": 9859,
+      "download_count": 9862,
       "asset_missing": false
     },
     {
@@ -3689,13 +3689,13 @@
     {
       "id": "wordPredictor",
       "name": "Word Predictor",
-      "url": "https://github.com/RareBird15/wordpredictor/releases/download/v1.8.1/wordPredictor-1.8.1.nvda-addon",
-      "version": "1.8.1",
+      "url": "https://github.com/RareBird15/wordpredictor/releases/download/v1.8.3/wordPredictor-1.8.3.nvda-addon",
+      "version": "1.8.3",
       "channel": "stable",
       "publisher": "Lanie",
-      "submission_time": 1797559618000,
+      "submission_time": 1797632920000,
       "on_github": true,
-      "download_count": 37,
+      "download_count": 17,
       "asset_missing": false
     },
     {
@@ -3707,7 +3707,7 @@
       "publisher": "Alberto Buffolino",
       "submission_time": 1780344397000,
       "on_github": true,
-      "download_count": 3242,
+      "download_count": 3244,
       "asset_missing": false
     },
     {
@@ -3719,7 +3719,7 @@
       "publisher": "Edilberto Fonseca",
       "submission_time": 1796408434000,
       "on_github": true,
-      "download_count": 127,
+      "download_count": 129,
       "asset_missing": false
     },
     {
@@ -3731,7 +3731,7 @@
       "publisher": "Marco Steinebach",
       "submission_time": 1793020019000,
       "on_github": true,
-      "download_count": 254,
+      "download_count": 255,
       "asset_missing": false
     },
     {
@@ -3743,7 +3743,7 @@
       "publisher": "Bill Dengler",
       "submission_time": 1778060794000,
       "on_github": true,
-      "download_count": 1382,
+      "download_count": 1383,
       "asset_missing": false
     },
     {
@@ -3815,7 +3815,7 @@
       "publisher": "Mohd Farhan Hussain",
       "submission_time": 1795358170000,
       "on_github": true,
-      "download_count": 259,
+      "download_count": 260,
       "asset_missing": false
     },
     {
@@ -3827,7 +3827,7 @@
       "publisher": "Felipe Porciuncula Zanabria",
       "submission_time": null,
       "on_github": true,
-      "download_count": 4600,
+      "download_count": 4602,
       "asset_missing": false
     },
     {
@@ -3839,7 +3839,7 @@
       "publisher": "Hamada Trichine",
       "submission_time": 1793018643000,
       "on_github": true,
-      "download_count": 1468,
+      "download_count": 1469,
       "asset_missing": false
     },
     {
@@ -3851,7 +3851,7 @@
       "publisher": "Rui Fontes",
       "submission_time": 1778114255000,
       "on_github": true,
-      "download_count": 6755,
+      "download_count": 6758,
       "asset_missing": false
     },
     {
@@ -3899,7 +3899,7 @@
       "publisher": "cary-rowen <cary-rowen@outlook.com>",
       "submission_time": 1795821091000,
       "on_github": true,
-      "download_count": 999,
+      "download_count": 1003,
       "asset_missing": false
     },
     {
@@ -3959,7 +3959,7 @@
       "publisher": "tspivey",
       "submission_time": 1793483345000,
       "on_github": true,
-      "download_count": 1525,
+      "download_count": 1527,
       "asset_missing": false
     },
     {
@@ -3971,7 +3971,7 @@
       "publisher": "Humza Rehan",
       "submission_time": 1796053221000,
       "on_github": true,
-      "download_count": 139,
+      "download_count": 140,
       "asset_missing": false
     },
     {
@@ -4007,7 +4007,7 @@
       "publisher": "Ömer Göktaş",
       "submission_time": 1797617091000,
       "on_github": true,
-      "download_count": 11,
+      "download_count": 21,
       "asset_missing": false
     },
     {
@@ -4019,7 +4019,7 @@
       "publisher": "Ibrahim Hamadeh",
       "submission_time": 1778191588000,
       "on_github": true,
-      "download_count": 3916,
+      "download_count": 3919,
       "asset_missing": false
     },
     {
@@ -4031,7 +4031,7 @@
       "publisher": "Shunxian Wu",
       "submission_time": 1778406363000,
       "on_github": true,
-      "download_count": 1078,
+      "download_count": 1079,
       "asset_missing": false
     },
     {
@@ -4067,7 +4067,7 @@
       "publisher": "Zvonimir Stanecic, RHVoice contributors",
       "submission_time": 1777550029000,
       "on_github": true,
-      "download_count": 19824,
+      "download_count": 19827,
       "asset_missing": false
     },
     {
@@ -4079,7 +4079,7 @@
       "publisher": "Corentin Bacqué-Cazenave",
       "submission_time": 1779807490000,
       "on_github": true,
-      "download_count": 4530,
+      "download_count": 4532,
       "asset_missing": false
     },
     {
@@ -4139,7 +4139,7 @@
       "publisher": "nvdaes",
       "submission_time": 1792878710000,
       "on_github": true,
-      "download_count": 549,
+      "download_count": 550,
       "asset_missing": false
     },
     {
@@ -4211,7 +4211,7 @@
       "publisher": "Jakub Lukowicz",
       "submission_time": 1778785121000,
       "on_github": true,
-      "download_count": 5998,
+      "download_count": 5999,
       "asset_missing": false
     },
     {
@@ -4247,7 +4247,7 @@
       "publisher": "Mahmood Hozhabri",
       "submission_time": 1796239361000,
       "on_github": true,
-      "download_count": 4380,
+      "download_count": 4390,
       "asset_missing": false
     },
     {
@@ -4259,7 +4259,7 @@
       "publisher": "Woody Tseng",
       "submission_time": 1794096406000,
       "on_github": true,
-      "download_count": 2526,
+      "download_count": 2527,
       "asset_missing": false
     },
     {
@@ -4295,7 +4295,7 @@
       "publisher": "James Scholes",
       "submission_time": 1779206008000,
       "on_github": true,
-      "download_count": 19430,
+      "download_count": 19443,
       "asset_missing": false
     },
     {
@@ -4343,7 +4343,7 @@
       "publisher": "Tony Malykh",
       "submission_time": 1778363681000,
       "on_github": true,
-      "download_count": 3432,
+      "download_count": 3433,
       "asset_missing": false
     },
     {
@@ -4379,7 +4379,7 @@
       "publisher": "Abdalrahmen Maher",
       "submission_time": 1750156582000,
       "on_github": true,
-      "download_count": 3328,
+      "download_count": 3329,
       "asset_missing": false
     },
     {
@@ -4391,7 +4391,7 @@
       "publisher": "BFW Würzburg",
       "submission_time": 1777724684000,
       "on_github": true,
-      "download_count": 494,
+      "download_count": 495,
       "asset_missing": false
     },
     {
@@ -4403,7 +4403,7 @@
       "publisher": "nvdaes",
       "submission_time": 1792879375000,
       "on_github": true,
-      "download_count": 1500,
+      "download_count": 1503,
       "asset_missing": false
     },
     {
@@ -4487,7 +4487,7 @@
       "publisher": "huaiyinfeilong",
       "submission_time": 1767072123000,
       "on_github": true,
-      "download_count": 2244,
+      "download_count": 2245,
       "asset_missing": false
     },
     {
@@ -4499,7 +4499,7 @@
       "publisher": "福恩",
       "submission_time": 1787626727000,
       "on_github": true,
-      "download_count": 4031,
+      "download_count": 4033,
       "asset_missing": false
     },
     {
@@ -4523,7 +4523,7 @@
       "publisher": "Fawaz Abdul Rahman",
       "submission_time": null,
       "on_github": true,
-      "download_count": 5738,
+      "download_count": 5740,
       "asset_missing": false
     },
     {
@@ -4631,7 +4631,7 @@
       "publisher": "KMSaini-dev",
       "submission_time": 1796208545000,
       "on_github": true,
-      "download_count": 110,
+      "download_count": 112,
       "asset_missing": false
     },
     {
@@ -4643,7 +4643,7 @@
       "publisher": "Muhammad",
       "submission_time": 1794035764000,
       "on_github": true,
-      "download_count": 762,
+      "download_count": 763,
       "asset_missing": false
     },
     {
@@ -4667,7 +4667,7 @@
       "publisher": "Rui Fontes",
       "submission_time": 1778714667000,
       "on_github": true,
-      "download_count": 1996,
+      "download_count": 1998,
       "asset_missing": false
     },
     {
@@ -4679,7 +4679,7 @@
       "publisher": "Cary-Rowen <manchen_0528@outlook.com>",
       "submission_time": 1792996924000,
       "on_github": true,
-      "download_count": 1407,
+      "download_count": 1410,
       "asset_missing": false
     },
     {
@@ -4715,7 +4715,7 @@
       "publisher": "Ali Ustek",
       "submission_time": 1794003700000,
       "on_github": true,
-      "download_count": 1094,
+      "download_count": 1096,
       "asset_missing": false
     },
     {
@@ -4739,7 +4739,7 @@
       "publisher": "Ramesh Patil",
       "submission_time": 1790679457000,
       "on_github": true,
-      "download_count": 350,
+      "download_count": 351,
       "asset_missing": false
     },
     {
@@ -4763,7 +4763,7 @@
       "publisher": "Rainer Brell",
       "submission_time": 1778065497000,
       "on_github": true,
-      "download_count": 10178,
+      "download_count": 10181,
       "asset_missing": false
     },
     {
@@ -4787,7 +4787,7 @@
       "publisher": "Harun Keskin",
       "submission_time": 1796738250000,
       "on_github": true,
-      "download_count": 35,
+      "download_count": 36,
       "asset_missing": false
     },
     {
@@ -4811,7 +4811,7 @@
       "publisher": "rajathtirumangalam",
       "submission_time": 1795266270000,
       "on_github": true,
-      "download_count": 113,
+      "download_count": 114,
       "asset_missing": false
     },
     {
@@ -4823,7 +4823,7 @@
       "publisher": "Rui Fontes",
       "submission_time": 1778456631000,
       "on_github": true,
-      "download_count": 5736,
+      "download_count": 5738,
       "asset_missing": false
     },
     {
@@ -4835,7 +4835,7 @@
       "publisher": "Jim Grimsby Jr. (jbgrimsby)",
       "submission_time": 1795855678000,
       "on_github": true,
-      "download_count": 644,
+      "download_count": 646,
       "asset_missing": false
     },
     {
@@ -4847,7 +4847,7 @@
       "publisher": "nvdaes",
       "submission_time": 1792878371000,
       "on_github": true,
-      "download_count": 461,
+      "download_count": 463,
       "asset_missing": false
     },
     {
@@ -4859,7 +4859,7 @@
       "publisher": "abdel792",
       "submission_time": 1797031821000,
       "on_github": true,
-      "download_count": 150,
+      "download_count": 151,
       "asset_missing": false
     },
     {
@@ -4871,7 +4871,7 @@
       "publisher": "cary-rowen <cary-rowen@outlook.com>",
       "submission_time": 1797211225000,
       "on_github": true,
-      "download_count": 449,
+      "download_count": 455,
       "asset_missing": false
     },
     {
@@ -4895,7 +4895,7 @@
       "publisher": "Chi Kim",
       "submission_time": 1796142884000,
       "on_github": true,
-      "download_count": 645,
+      "download_count": 647,
       "asset_missing": false
     },
     {
@@ -4955,7 +4955,7 @@
       "publisher": "Cary-rowen",
       "submission_time": null,
       "on_github": true,
-      "download_count": 3115,
+      "download_count": 3117,
       "asset_missing": false
     },
     {
@@ -4967,7 +4967,7 @@
       "publisher": "Raja Hamid",
       "submission_time": 1797247441000,
       "on_github": true,
-      "download_count": 262,
+      "download_count": 263,
       "asset_missing": false
     },
     {
@@ -5003,7 +5003,7 @@
       "publisher": "Luke Davis",
       "submission_time": 1779361379000,
       "on_github": true,
-      "download_count": 6161,
+      "download_count": 6163,
       "asset_missing": false
     },
     {
@@ -5015,7 +5015,7 @@
       "publisher": "Shunxian Wu",
       "submission_time": 1778347186000,
       "on_github": true,
-      "download_count": 2039,
+      "download_count": 2040,
       "asset_missing": false
     },
     {
@@ -5063,7 +5063,7 @@
       "publisher": "Hassan AlBarshoumy",
       "submission_time": 1794544420000,
       "on_github": true,
-      "download_count": 787,
+      "download_count": 788,
       "asset_missing": false
     },
     {
@@ -5121,7 +5121,7 @@
       "publisher": "Patrick Barboza <patrickbarboza774@gmail.com>, Wendrill Aksenow Brandão <wendrillaksenow@gmail.com>",
       "submission_time": 1785435625000,
       "on_github": true,
-      "download_count": 1119,
+      "download_count": 1120,
       "asset_missing": false
     },
     {
@@ -5181,7 +5181,7 @@
       "publisher": "abdel792",
       "submission_time": 1797032419000,
       "on_github": true,
-      "download_count": 495,
+      "download_count": 499,
       "asset_missing": false
     },
     {
@@ -5205,7 +5205,7 @@
       "publisher": "Cary-rowen <manchen_0528@outlook.com>",
       "submission_time": 1790482425000,
       "on_github": true,
-      "download_count": 427,
+      "download_count": 428,
       "asset_missing": false
     },
     {
@@ -5229,7 +5229,7 @@
       "publisher": "rajathtirumangalam",
       "submission_time": 1795887130000,
       "on_github": true,
-      "download_count": 141,
+      "download_count": 142,
       "asset_missing": false
     },
     {
@@ -5253,7 +5253,7 @@
       "publisher": "Juliano Lopes",
       "submission_time": 1781895029000,
       "on_github": true,
-      "download_count": 1379,
+      "download_count": 1380,
       "asset_missing": false
     },
     {
@@ -5265,7 +5265,7 @@
       "publisher": "Alessandro Albano, Simone Dal Maso, Davide Decarne",
       "submission_time": 1778316197000,
       "on_github": true,
-      "download_count": 50904,
+      "download_count": 50960,
       "asset_missing": false
     },
     {
@@ -5301,7 +5301,7 @@
       "publisher": "Gozaltech",
       "submission_time": null,
       "on_github": true,
-      "download_count": 4352,
+      "download_count": 4354,
       "asset_missing": false
     },
     {
@@ -5337,7 +5337,7 @@
       "publisher": "Rainer Brell",
       "submission_time": 1793121335000,
       "on_github": true,
-      "download_count": 589,
+      "download_count": 590,
       "asset_missing": false
     },
     {
@@ -5385,7 +5385,7 @@
       "publisher": "NVDA_TH",
       "submission_time": 1797143303000,
       "on_github": true,
-      "download_count": 639,
+      "download_count": 643,
       "asset_missing": false
     },
     {
@@ -5481,7 +5481,7 @@
       "publisher": "fdrv161",
       "submission_time": 1793269108000,
       "on_github": true,
-      "download_count": 213,
+      "download_count": 214,
       "asset_missing": false
     },
     {
@@ -5505,7 +5505,7 @@
       "publisher": "hxebolax",
       "submission_time": null,
       "on_github": true,
-      "download_count": 5869,
+      "download_count": 5871,
       "asset_missing": false
     },
     {
@@ -5517,7 +5517,7 @@
       "publisher": "Nguyen Anh Duc <ducna1803@gmail.com>, Dao Duc Trung <trung@ddt.one> and Pham Hung Vuong <hungvuong106206@gmail.com>",
       "submission_time": 1792546938000,
       "on_github": true,
-      "download_count": 5128,
+      "download_count": 5138,
       "asset_missing": false
     },
     {
@@ -5553,7 +5553,7 @@
       "publisher": "Pierre-Louis Renaud",
       "submission_time": 1794810431000,
       "on_github": true,
-      "download_count": 3002,
+      "download_count": 3005,
       "asset_missing": false
     },
     {
@@ -5565,7 +5565,7 @@
       "publisher": "Guilherme Ítalo",
       "submission_time": 1796937196000,
       "on_github": true,
-      "download_count": 154,
+      "download_count": 155,
       "asset_missing": false
     },
     {
@@ -5577,7 +5577,7 @@
       "publisher": "Roscommon Systems",
       "submission_time": 1795609090000,
       "on_github": true,
-      "download_count": 130,
+      "download_count": 131,
       "asset_missing": false
     },
     {
@@ -5589,7 +5589,7 @@
       "publisher": "Peet Itsawat",
       "submission_time": 1796129509000,
       "on_github": true,
-      "download_count": 480,
+      "download_count": 483,
       "asset_missing": false
     },
     {
@@ -5637,7 +5637,7 @@
       "publisher": "ClippyCat",
       "submission_time": 1796859059000,
       "on_github": true,
-      "download_count": 93,
+      "download_count": 94,
       "asset_missing": false
     },
     {
@@ -5649,7 +5649,7 @@
       "publisher": "Emrah Bölükbaşı",
       "submission_time": 1795539334000,
       "on_github": true,
-      "download_count": 169,
+      "download_count": 170,
       "asset_missing": false
     },
     {
@@ -5673,7 +5673,7 @@
       "publisher": "Luziano Silva",
       "submission_time": 1797609037000,
       "on_github": true,
-      "download_count": 16,
+      "download_count": 29,
       "asset_missing": false
     },
     {
@@ -5707,7 +5707,7 @@
       "publisher": "Bora FIRLANGEÇ",
       "submission_time": null,
       "on_github": true,
-      "download_count": 9839,
+      "download_count": 9840,
       "asset_missing": false
     },
     {
@@ -5791,7 +5791,7 @@
       "publisher": "Rosendo Barde Hubilla Jr.",
       "submission_time": 1795187923000,
       "on_github": true,
-      "download_count": 168,
+      "download_count": 169,
       "asset_missing": false
     },
     {
@@ -5815,7 +5815,7 @@
       "publisher": "Arseniy Polyakov",
       "submission_time": 1763697188000,
       "on_github": true,
-      "download_count": 1433,
+      "download_count": 1434,
       "asset_missing": false
     },
     {
@@ -5839,7 +5839,7 @@
       "publisher": "Javi Dominguez",
       "submission_time": 1796497008000,
       "on_github": true,
-      "download_count": 1723,
+      "download_count": 1730,
       "asset_missing": false
     },
     {
@@ -5851,7 +5851,7 @@
       "publisher": "Bibek Sharma Dhakal",
       "submission_time": 1797069840000,
       "on_github": true,
-      "download_count": 359,
+      "download_count": 362,
       "asset_missing": false
     },
     {
@@ -5911,7 +5911,7 @@
       "publisher": "Çağrı Doğan <cagrid@hotmail.com>",
       "submission_time": 1796417747000,
       "on_github": true,
-      "download_count": 193,
+      "download_count": 194,
       "asset_missing": false
     },
     {
@@ -5935,7 +5935,7 @@
       "publisher": "Alexandru Vida",
       "submission_time": 1788186638000,
       "on_github": true,
-      "download_count": 1296,
+      "download_count": 1297,
       "asset_missing": false
     },
     {
@@ -5959,7 +5959,7 @@
       "publisher": "Mister Anas",
       "submission_time": 1780517186000,
       "on_github": true,
-      "download_count": 1921,
+      "download_count": 1922,
       "asset_missing": false
     },
     {
@@ -6007,7 +6007,7 @@
       "publisher": "Nael Sayegh",
       "submission_time": 1778424960000,
       "on_github": true,
-      "download_count": 2174,
+      "download_count": 2175,
       "asset_missing": false
     },
     {
@@ -6019,7 +6019,7 @@
       "publisher": "Cary-rowen <manchen_0528@outlook.com>",
       "submission_time": 1777519840000,
       "on_github": true,
-      "download_count": 1701,
+      "download_count": 1703,
       "asset_missing": false
     },
     {
@@ -6031,7 +6031,7 @@
       "publisher": "Emrah Bölükbaşı",
       "submission_time": 1796317772000,
       "on_github": true,
-      "download_count": 98,
+      "download_count": 101,
       "asset_missing": false
     },
     {
@@ -6077,7 +6077,7 @@
       "publisher": "Cary-rowen, NVDA Chinese Community and other contributors, Original work by SmileSky<mzdk100@foxmail.com>",
       "submission_time": 1791401346000,
       "on_github": true,
-      "download_count": 1485,
+      "download_count": 1489,
       "asset_missing": false
     },
     {
@@ -6089,7 +6089,7 @@
       "publisher": "ADEM ERDOĞAN",
       "submission_time": 1780885796000,
       "on_github": true,
-      "download_count": 1184,
+      "download_count": 1185,
       "asset_missing": false
     },
     {
@@ -6113,7 +6113,7 @@
       "publisher": "arvin",
       "submission_time": 1794485271000,
       "on_github": true,
-      "download_count": 217,
+      "download_count": 218,
       "asset_missing": false
     },
     {
@@ -6185,7 +6185,7 @@
       "publisher": "josephsl",
       "submission_time": 1797336377000,
       "on_github": true,
-      "download_count": 1292,
+      "download_count": 1311,
       "asset_missing": false
     },
     {
@@ -6245,7 +6245,7 @@
       "publisher": "Tony Gebhard",
       "submission_time": 1796225436000,
       "on_github": true,
-      "download_count": 858,
+      "download_count": 864,
       "asset_missing": false
     },
     {
@@ -6317,7 +6317,7 @@
       "publisher": "Derek Riemer <driemer.riemer@gmail.com>, Tuukka Ojala <tuukka.ojala@gmail.com>",
       "submission_time": 1780381379000,
       "on_github": true,
-      "download_count": 5694,
+      "download_count": 5696,
       "asset_missing": false
     },
     {
@@ -6329,7 +6329,7 @@
       "publisher": "Hear2Read",
       "submission_time": 1783501988000,
       "on_github": true,
-      "download_count": 3696,
+      "download_count": 3698,
       "asset_missing": false
     },
     {
@@ -6365,7 +6365,7 @@
       "publisher": "jmdaweb",
       "submission_time": 1777462260000,
       "on_github": true,
-      "download_count": 7866,
+      "download_count": 7868,
       "asset_missing": false
     },
     {
@@ -6389,7 +6389,7 @@
       "publisher": "Justin Coffin",
       "submission_time": 1793285613000,
       "on_github": true,
-      "download_count": 987,
+      "download_count": 988,
       "asset_missing": false
     },
     {
@@ -6413,7 +6413,7 @@
       "publisher": "Wellington Cruz",
       "submission_time": 1791840266000,
       "on_github": true,
-      "download_count": 429,
+      "download_count": 430,
       "asset_missing": false
     },
     {
@@ -6437,7 +6437,7 @@
       "publisher": "Javi Dominguez",
       "submission_time": 1787423144000,
       "on_github": true,
-      "download_count": 1369,
+      "download_count": 1370,
       "asset_missing": false
     },
     {
@@ -6461,7 +6461,7 @@
       "publisher": "addonFactory",
       "submission_time": 1788787745000,
       "on_github": true,
-      "download_count": 1769,
+      "download_count": 1770,
       "asset_missing": false
     },
     {
@@ -6489,18 +6489,6 @@
       "asset_missing": false
     },
     {
-      "id": "myAssistant",
-      "name": "My assistant",
-      "url": "https://github.com/Mahadeesh18/myAssistant/releases/download/1.4/myAssistant.Version.1.4.nvda-addon",
-      "version": "1.4",
-      "channel": "stable",
-      "publisher": "Rithishwaran <rithishwaran.v0@gmail.com> And Mahadeesh <Mahadeesh18@gmail.com>",
-      "submission_time": 1791944578000,
-      "on_github": true,
-      "download_count": 399,
-      "asset_missing": false
-    },
-    {
       "id": "TranslateAdvanced",
       "name": "Advanced Translator",
       "url": "https://github.com/hxebolax/TranslateAdvanced/releases/download/2024.09.19/TranslateAdvanced-2024.09.19.nvda-addon",
@@ -6509,7 +6497,7 @@
       "publisher": "hxebolax",
       "submission_time": 1726769315000,
       "on_github": true,
-      "download_count": 10243,
+      "download_count": 10244,
       "asset_missing": false
     },
     {
@@ -6533,7 +6521,7 @@
       "publisher": "Chai Chaimee and Malee Yamazaki",
       "submission_time": 1794626509000,
       "on_github": true,
-      "download_count": 778,
+      "download_count": 779,
       "asset_missing": false
     },
     {
@@ -6569,7 +6557,7 @@
       "publisher": "jmdaweb",
       "submission_time": 1794173955000,
       "on_github": true,
-      "download_count": 3958,
+      "download_count": 3966,
       "asset_missing": false
     },
     {
@@ -6581,7 +6569,7 @@
       "publisher": "roundface",
       "submission_time": 1796603098000,
       "on_github": true,
-      "download_count": 101,
+      "download_count": 102,
       "asset_missing": false
     },
     {
@@ -6593,7 +6581,7 @@
       "publisher": "jpavonabian",
       "submission_time": 1797114013000,
       "on_github": true,
-      "download_count": 231,
+      "download_count": 233,
       "asset_missing": false
     },
     {
@@ -6605,7 +6593,7 @@
       "publisher": "josephsl",
       "submission_time": 1797335881000,
       "on_github": true,
-      "download_count": 1565,
+      "download_count": 1584,
       "asset_missing": false
     },
     {
@@ -6617,7 +6605,7 @@
       "publisher": "Edilberto Fonseca",
       "submission_time": 1788204537000,
       "on_github": true,
-      "download_count": 989,
+      "download_count": 992,
       "asset_missing": false
     },
     {
@@ -6699,7 +6687,7 @@
       "publisher": "Vihanga Madumal Rashmika",
       "submission_time": 1795526876000,
       "on_github": true,
-      "download_count": 102,
+      "download_count": 104,
       "asset_missing": false
     },
     {
@@ -6747,7 +6735,7 @@
       "publisher": "Rui Batista",
       "submission_time": 1787598721000,
       "on_github": true,
-      "download_count": 10040,
+      "download_count": 10044,
       "asset_missing": false
     },
     {
@@ -6795,7 +6783,7 @@
       "publisher": "MehmetAykurt",
       "submission_time": 1797199528000,
       "on_github": true,
-      "download_count": 134,
+      "download_count": 136,
       "asset_missing": false
     },
     {
@@ -6867,7 +6855,7 @@
       "publisher": "Rui Fontes",
       "submission_time": 1778442365000,
       "on_github": true,
-      "download_count": 3107,
+      "download_count": 3108,
       "asset_missing": false
     },
     {
@@ -6879,7 +6867,7 @@
       "publisher": "Neil Soiffer",
       "submission_time": 1792627023000,
       "on_github": true,
-      "download_count": 1981,
+      "download_count": 1983,
       "asset_missing": false
     },
     {
@@ -6987,7 +6975,7 @@
       "publisher": "Cyrille Bougot",
       "submission_time": 1787570347000,
       "on_github": true,
-      "download_count": 1813,
+      "download_count": 1816,
       "asset_missing": false
     },
     {
@@ -6999,7 +6987,7 @@
       "publisher": "Tuukka Ojala",
       "submission_time": 1778180411000,
       "on_github": true,
-      "download_count": 2627,
+      "download_count": 2628,
       "asset_missing": false
     },
     {
@@ -7011,7 +6999,7 @@
       "publisher": "kostya Gladkiy",
       "submission_time": 1797275529000,
       "on_github": true,
-      "download_count": 3352,
+      "download_count": 3383,
       "asset_missing": false
     },
     {
@@ -7023,7 +7011,7 @@
       "publisher": "Oleksandr Gryshchenko",
       "submission_time": 1792771851000,
       "on_github": true,
-      "download_count": 2120,
+      "download_count": 2121,
       "asset_missing": false
     },
     {
@@ -7047,7 +7035,7 @@
       "publisher": "Gozaltech",
       "submission_time": null,
       "on_github": true,
-      "download_count": 3097,
+      "download_count": 3098,
       "asset_missing": false
     },
     {
@@ -7059,7 +7047,7 @@
       "publisher": "Marlon Brandão de Sousa",
       "submission_time": 1784552424000,
       "on_github": true,
-      "download_count": 1533,
+      "download_count": 1534,
       "asset_missing": false
     },
     {
@@ -7071,7 +7059,7 @@
       "publisher": "nvdaes",
       "submission_time": 1792878544000,
       "on_github": true,
-      "download_count": 789,
+      "download_count": 790,
       "asset_missing": false
     },
     {
@@ -7119,7 +7107,7 @@
       "publisher": "Emil-18",
       "submission_time": 1788733589000,
       "on_github": true,
-      "download_count": 1238,
+      "download_count": 1241,
       "asset_missing": false
     },
     {
@@ -7143,7 +7131,7 @@
       "publisher": "Mehmet Aykurt",
       "submission_time": 1797487697000,
       "on_github": true,
-      "download_count": 117,
+      "download_count": 119,
       "asset_missing": false
     },
     {
@@ -7191,7 +7179,7 @@
       "publisher": "Rui Fontes",
       "submission_time": 1778429199000,
       "on_github": true,
-      "download_count": 4892,
+      "download_count": 4894,
       "asset_missing": false
     },
     {
@@ -7215,7 +7203,7 @@
       "publisher": "josephsl",
       "submission_time": 1794502162000,
       "on_github": true,
-      "download_count": 2638,
+      "download_count": 2641,
       "asset_missing": false
     },
     {
@@ -7251,7 +7239,7 @@
       "publisher": "nvdaes",
       "submission_time": 1792878269000,
       "on_github": true,
-      "download_count": 2019,
+      "download_count": 2022,
       "asset_missing": false
     },
     {
@@ -7263,7 +7251,7 @@
       "publisher": "Muhammad",
       "submission_time": 1794035254000,
       "on_github": true,
-      "download_count": 965,
+      "download_count": 968,
       "asset_missing": false
     },
     {
@@ -7323,7 +7311,7 @@
       "publisher": "Javi Dominguez",
       "submission_time": 1787391888000,
       "on_github": true,
-      "download_count": 2041,
+      "download_count": 2042,
       "asset_missing": false
     },
     {
@@ -7335,7 +7323,7 @@
       "publisher": "Çağrı Doğan <cagrid@hotmail.com>",
       "submission_time": 1793272992000,
       "on_github": true,
-      "download_count": 202,
+      "download_count": 203,
       "asset_missing": false
     },
     {
@@ -7407,7 +7395,7 @@
       "publisher": "josephsl",
       "submission_time": 1797336790000,
       "on_github": true,
-      "download_count": 3202,
+      "download_count": 3262,
       "asset_missing": false
     },
     {
@@ -7419,7 +7407,7 @@
       "publisher": "ELANGOVAN",
       "submission_time": 1796225333000,
       "on_github": true,
-      "download_count": 180,
+      "download_count": 181,
       "asset_missing": false
     },
     {
@@ -7455,7 +7443,7 @@
       "publisher": "Chai Chaimee",
       "submission_time": 1794451121000,
       "on_github": true,
-      "download_count": 974,
+      "download_count": 975,
       "asset_missing": false
     },
     {
@@ -7479,7 +7467,7 @@
       "publisher": "ALESSANDRA MARTINS DO CARMO",
       "submission_time": 1792734373000,
       "on_github": true,
-      "download_count": 296,
+      "download_count": 297,
       "asset_missing": false
     },
     {
@@ -7503,7 +7491,7 @@
       "publisher": "Rui Batista",
       "submission_time": 1787581432000,
       "on_github": true,
-      "download_count": 10267,
+      "download_count": 10271,
       "asset_missing": false
     },
     {
@@ -7527,7 +7515,7 @@
       "publisher": "Ahmed Samy",
       "submission_time": 1777997176000,
       "on_github": true,
-      "download_count": 2205,
+      "download_count": 2206,
       "asset_missing": false
     },
     {
@@ -7575,7 +7563,7 @@
       "publisher": "Salih Eroğul",
       "submission_time": 1796396503000,
       "on_github": true,
-      "download_count": 49,
+      "download_count": 50,
       "asset_missing": false
     },
     {
@@ -7635,7 +7623,7 @@
       "publisher": "Julio Villa",
       "submission_time": 1792602035000,
       "on_github": true,
-      "download_count": 110,
+      "download_count": 111,
       "asset_missing": false
     },
     {
@@ -7719,7 +7707,7 @@
       "publisher": "Leonard de Ruijter",
       "submission_time": 1745436504000,
       "on_github": true,
-      "download_count": 643,
+      "download_count": 644,
       "asset_missing": false
     },
     {
@@ -7779,7 +7767,7 @@
       "publisher": "Oleksandr Gryshchenko <grisov.nvaccess@mailnull.com>",
       "submission_time": null,
       "on_github": true,
-      "download_count": 3168,
+      "download_count": 3170,
       "asset_missing": false
     },
     {
@@ -8043,7 +8031,7 @@
       "publisher": "Leos",
       "submission_time": 1797125399000,
       "on_github": true,
-      "download_count": 38,
+      "download_count": 39,
       "asset_missing": false
     },
     {
@@ -8187,7 +8175,7 @@
       "publisher": "Javi Dominguez",
       "submission_time": 1792092101000,
       "on_github": true,
-      "download_count": 354,
+      "download_count": 356,
       "asset_missing": false
     },
     {
@@ -8247,7 +8235,7 @@
       "publisher": "nvdaes",
       "submission_time": 1790495774000,
       "on_github": true,
-      "download_count": 520,
+      "download_count": 521,
       "asset_missing": false
     },
     {
@@ -8435,7 +8423,7 @@
       "publisher": "Mahmood Hozhabri",
       "submission_time": 1791295556000,
       "on_github": true,
-      "download_count": 1128,
+      "download_count": 1130,
       "asset_missing": false
     },
     {
@@ -8471,7 +8459,7 @@
       "publisher": "cary-rowen <cary-rowen@outlook.com>",
       "submission_time": 1791616518000,
       "on_github": true,
-      "download_count": 159,
+      "download_count": 160,
       "asset_missing": false
     },
     {
@@ -8567,7 +8555,7 @@
       "publisher": "Amirali Amiri",
       "submission_time": 1796409612000,
       "on_github": true,
-      "download_count": 89,
+      "download_count": 90,
       "asset_missing": false
     },
     {
@@ -8579,7 +8567,7 @@
       "publisher": "KINTO Technologies Corporation",
       "submission_time": 1797400829000,
       "on_github": true,
-      "download_count": 42,
+      "download_count": 43,
       "asset_missing": false
     },
     {
@@ -8627,7 +8615,7 @@
       "publisher": "Emanuel Helms",
       "submission_time": 1796143365000,
       "on_github": true,
-      "download_count": 74,
+      "download_count": 75,
       "asset_missing": false
     },
     {
@@ -8639,7 +8627,7 @@
       "publisher": "Alessandro Albano, Simone Dal Maso, Davide Decarne",
       "submission_time": 1734082639000,
       "on_github": true,
-      "download_count": 113205,
+      "download_count": 113206,
       "asset_missing": false
     },
     {
@@ -8723,7 +8711,7 @@
       "publisher": "Peem Narkkhwan",
       "submission_time": 1787111037000,
       "on_github": true,
-      "download_count": 1036,
+      "download_count": 1037,
       "asset_missing": false
     },
     {
@@ -8747,7 +8735,7 @@
       "publisher": "Javi Dominguez",
       "submission_time": null,
       "on_github": true,
-      "download_count": 1033,
+      "download_count": 1034,
       "asset_missing": false
     },
     {
@@ -8783,7 +8771,7 @@
       "publisher": "Luke Davis",
       "submission_time": null,
       "on_github": true,
-      "download_count": 1019,
+      "download_count": 1020,
       "asset_missing": false
     },
     {
@@ -8819,7 +8807,7 @@
       "publisher": "josephsl",
       "submission_time": 1775445158000,
       "on_github": true,
-      "download_count": 786,
+      "download_count": 787,
       "asset_missing": false
     },
     {
@@ -8831,7 +8819,7 @@
       "publisher": "Hear2Read",
       "submission_time": 1783095509000,
       "on_github": true,
-      "download_count": 1195,
+      "download_count": 1197,
       "asset_missing": false
     },
     {
@@ -8999,7 +8987,7 @@
       "publisher": "Derek Riemer <driemer.riemer@gmail.com>",
       "submission_time": 1732609542000,
       "on_github": true,
-      "download_count": 1100,
+      "download_count": 1101,
       "asset_missing": false
     },
     {
@@ -9119,7 +9107,7 @@
       "publisher": "Rui Batista",
       "submission_time": 1796598043000,
       "on_github": true,
-      "download_count": 1235,
+      "download_count": 1243,
       "asset_missing": false
     },
     {
@@ -9179,7 +9167,7 @@
       "publisher": "Burman's Computer and Education Ltd.",
       "submission_time": 1788528338000,
       "on_github": true,
-      "download_count": 708,
+      "download_count": 710,
       "asset_missing": false
     },
     {
@@ -9287,7 +9275,7 @@
       "publisher": "Anuj sharma",
       "submission_time": 1789234074000,
       "on_github": true,
-      "download_count": 331,
+      "download_count": 332,
       "asset_missing": false
     },
     {
@@ -9311,7 +9299,7 @@
       "publisher": "nvdaes",
       "submission_time": 1734293099000,
       "on_github": true,
-      "download_count": 1038,
+      "download_count": 1039,
       "asset_missing": false
     },
     {
@@ -9347,7 +9335,7 @@
       "publisher": "Leonard de Ruijter",
       "submission_time": 1791207469000,
       "on_github": true,
-      "download_count": 1051,
+      "download_count": 1052,
       "asset_missing": false
     },
     {
@@ -9371,7 +9359,7 @@
       "publisher": "nvdaes",
       "submission_time": null,
       "on_github": true,
-      "download_count": 1326,
+      "download_count": 1327,
       "asset_missing": false
     },
     {
@@ -9419,7 +9407,7 @@
       "publisher": "josephsl",
       "submission_time": 1797344629000,
       "on_github": true,
-      "download_count": 14,
+      "download_count": 15,
       "asset_missing": false
     },
     {
@@ -9467,7 +9455,7 @@
       "publisher": "nvdaes",
       "submission_time": 1738412072000,
       "on_github": true,
-      "download_count": 1381,
+      "download_count": 1384,
       "asset_missing": false
     },
     {
@@ -9539,7 +9527,7 @@
       "publisher": "nvdaes",
       "submission_time": 1740923649000,
       "on_github": true,
-      "download_count": 757,
+      "download_count": 758,
       "asset_missing": false
     },
     {
@@ -9587,7 +9575,7 @@
       "publisher": "addonFactory",
       "submission_time": 1789393657000,
       "on_github": true,
-      "download_count": 598,
+      "download_count": 599,
       "asset_missing": false
     },
     {
@@ -9623,7 +9611,7 @@
       "publisher": "nvdaes",
       "submission_time": 1738175598000,
       "on_github": true,
-      "download_count": 966,
+      "download_count": 967,
       "asset_missing": false
     },
     {
@@ -9659,7 +9647,7 @@
       "publisher": "nvdaes",
       "submission_time": null,
       "on_github": true,
-      "download_count": 1269,
+      "download_count": 1270,
       "asset_missing": false
     },
     {
@@ -9671,7 +9659,7 @@
       "publisher": "nvdaes",
       "submission_time": 1739475523000,
       "on_github": true,
-      "download_count": 369,
+      "download_count": 370,
       "asset_missing": false
     },
     {
@@ -9695,7 +9683,7 @@
       "publisher": "AAClause",
       "submission_time": 1793393077000,
       "on_github": true,
-      "download_count": 607,
+      "download_count": 610,
       "asset_missing": false
     },
     {
@@ -9731,7 +9719,7 @@
       "publisher": "nvdaes",
       "submission_time": 1739567091000,
       "on_github": true,
-      "download_count": 993,
+      "download_count": 994,
       "asset_missing": false
     },
     {
@@ -9755,7 +9743,7 @@
       "publisher": "Kirill Belousov <cyrmax@internet.ru>",
       "submission_time": null,
       "on_github": true,
-      "download_count": 2283,
+      "download_count": 2284,
       "asset_missing": false
     },
     {
@@ -9863,7 +9851,7 @@
       "publisher": "Javi Dominguez",
       "submission_time": 1778448752000,
       "on_github": true,
-      "download_count": 2258,
+      "download_count": 2260,
       "asset_missing": false
     },
     {
@@ -9887,7 +9875,7 @@
       "publisher": "Javi Dominguez",
       "submission_time": null,
       "on_github": true,
-      "download_count": 1411,
+      "download_count": 1412,
       "asset_missing": false
     },
     {
@@ -9911,7 +9899,7 @@
       "publisher": "josephsl",
       "submission_time": 1787098217000,
       "on_github": true,
-      "download_count": 529,
+      "download_count": 530,
       "asset_missing": false
     },
     {
@@ -9971,7 +9959,7 @@
       "publisher": "Javi Dominguez",
       "submission_time": 1777756277000,
       "on_github": true,
-      "download_count": 835,
+      "download_count": 836,
       "asset_missing": false
     },
     {
@@ -9983,7 +9971,7 @@
       "publisher": "nvdaes",
       "submission_time": null,
       "on_github": true,
-      "download_count": 1347,
+      "download_count": 1348,
       "asset_missing": false
     },
     {
@@ -10031,7 +10019,7 @@
       "publisher": "nvdaes",
       "submission_time": 1738174134000,
       "on_github": true,
-      "download_count": 1091,
+      "download_count": 1095,
       "asset_missing": false
     },
     {
@@ -10067,7 +10055,7 @@
       "publisher": "addonWorkshop",
       "submission_time": 1757860570000,
       "on_github": true,
-      "download_count": 426,
+      "download_count": 427,
       "asset_missing": false
     },
     {
@@ -10079,7 +10067,7 @@
       "publisher": "josephsl",
       "submission_time": 1797336772000,
       "on_github": true,
-      "download_count": 92,
+      "download_count": 94,
       "asset_missing": false
     },
     {
